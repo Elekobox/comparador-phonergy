@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Comparador de luz y gas Phonergy</title>
-<meta name="claude:search" content="Comparador de facturas de luz y gas de Phonergy (Ribadeo) para clientes en España. El cliente introduce los datos de su factura (días, potencia, consumo y lo que pagó) y ve solo el precio nuevo que pagaría y cuánto ahorra al año, sin nombres de compañías, con botones para llamar o enviar la factura por email a Phonergy.">
+<meta name="claude:search" content="Comparador de facturas de luz y gas de Phonergy (Ribadeo) para clientes en España. El cliente introduce los datos de su factura (días, potencia, consumo y lo que pagó) y ve solo el precio nuevo que pagaría y cuánto ahorra al año, sin nombres de compañías, con botones para enviar la factura por WhatsApp o email a Phonergy.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
@@ -191,7 +191,7 @@ footer .brand img{border-radius:12px;background:#fff}
   </div>
 </header>
 <div class="band confianza"><ul class="wrap">
-  <li>📍 Tiendas en Ribadeo y Burela</li>
+  <li>📍 Oficina en Ribadeo, en A Mariña</li>
   <li>💶 Gratis para ti</li>
   <li>⚡ Sin cortes de luz ni obras</li>
   <li>🤝 Nos encargamos de todo el papeleo</li>
@@ -275,7 +275,7 @@ footer .brand img{border-radius:12px;background:#fff}
         <h3>¿Te interesa? Nosotros te hacemos el cambio</h3>
         <p>Envíanos tu factura y en Phonergy te decimos la compañía y nos encargamos de todo el cambio, sin coste para ti.</p>
         <div class="cta-btns">
-          <a class="btn tel" id="wa" href="tel:+34982108410">Llamar al 982 10 84 10</a>
+          <a class="btn wa" id="wa" href="https://wa.me/34604000852" target="_blank" rel="noopener">Enviar factura por WhatsApp</a>
           <a class="btn" id="mail" href="mailto:gerencia@phonergy.es" target="_blank" rel="noopener">Enviar factura por email</a>
         </div>
         <details class="llamada" id="llamada">
@@ -294,7 +294,7 @@ footer .brand img{border-radius:12px;background:#fff}
             <p class="llam-st" id="ll-st" aria-live="polite"></p>
           </form>
         </details>
-        <p class="cta-dato">Teléfono: <b>982 10 84 10</b> · Email: <b>gerencia@phonergy.es</b><br>Adjunta una foto o el PDF de tu factura en el email, o tráela a la tienda: Av. de Asturias 9, bajo, Ribadeo.</p>
+        <p class="cta-dato">WhatsApp y teléfono: <b>604 000 852</b> · Email: <b>gerencia@phonergy.es</b><br>Adjunta una foto o el PDF de tu factura en el mensaje, o tráela a la oficina: Av. de Asturias 9 Bajo, Local 2, Ribadeo.</p>
       </div>
       <p class="note">Estimación con las mejores ofertas actuales del mercado, revisadas cada día, sin descuentos de bienvenida y con impuestos (IVA 21 %, impuesto eléctrico o de hidrocarburos), bono social y alquiler de contador. El precio final te lo confirmamos al ver tu factura.</p>
     </div>
@@ -319,7 +319,7 @@ footer .brand img{border-radius:12px;background:#fff}
   <div class="wrap">
     <h2>¿También pagas mucho de fibra y móvil?</h2>
     <p>En Phonergy somos expertos en móviles y energía: te revisamos la tarifa de internet y móvil y te decimos si puedes pagar menos con la misma velocidad y los mismos gigas. Sin compromiso.</p>
-    <div class="cta-btns"><a class="btn tel" id="wa-movil" href="tel:+34982108410">Llamar al 982 10 84 10</a></div>
+    <div class="cta-btns"><a class="btn wa" id="wa-movil" href="https://wa.me/34604000852?text=Hola%20Phonergy%2C%20quiero%20que%20me%20revis%C3%A9is%20la%20tarifa%20de%20fibra%20y%20m%C3%B3vil." target="_blank" rel="noopener">Revisar mi fibra y móvil por WhatsApp</a></div>
   </div>
 </section>
 
@@ -327,7 +327,7 @@ footer .brand img{border-radius:12px;background:#fff}
   <div class="wrap brand">
     <img src="logo.png" alt="" width="64" height="64">
     <div>
-      <p>Una herramienta gratuita de <b>Phonergy SL</b> (CIF B42786186) · Av. de Asturias 9, bajo, 27700 Ribadeo (Lugo) · Teléfono 982 10 84 10 · gerencia@phonergy.es · <a href="privacidad.html">Privacidad</a></p>
+      <p>Una herramienta gratuita de <b>Phonergy SL</b> (CIF B42786186) · Av. de Asturias 9 Bajo, Local 2, 27700 Ribadeo (Lugo) · WhatsApp y teléfono 604 000 852 · gerencia@phonergy.es · <a href="privacidad.html">Privacidad</a></p>
       <p>Cálculo con los impuestos y cargos vigentes en España: IVA 21 %, impuesto especial sobre la electricidad 5,11 %, financiación del bono social, impuesto de hidrocarburos 0,00234 €/kWh. Es una estimación para comparar; la factura real puede variar en céntimos. Esta web no usa cookies.</p>
     </div>
   </div>
@@ -425,7 +425,7 @@ function render(){
   msg+=` Os envío mi factura para que me hagáis el cambio.`;
   ultimo={tipo:tab,mensaje:msg};
   avisos();
-  $("wa").href="tel:+34982108410";
+  $("wa").href="https://wa.me/34604000852?text="+encodeURIComponent(msg);
   $("mail").href="mailto:gerencia@phonergy.es?subject="+encodeURIComponent("Quiero cambiar mi tarifa de "+tab)+"&body="+encodeURIComponent(msg+"\n\n(Adjunto la factura)");
 }
 
@@ -486,7 +486,7 @@ async function pedirLlamada(e){
     else throw new Error(j.message||r.status);
   }catch(err){
     console.warn(err);st.className="llam-st ko";
-    st.innerHTML=`No se ha podido enviar. Llámanos al <a href="tel:+34982108410">982 10 84 10</a> o escríbenos a gerencia@phonergy.es.`;
+    st.innerHTML=`No se ha podido enviar. Escríbenos por <a href="https://wa.me/34604000852" target="_blank" rel="noopener">WhatsApp al 604 000 852</a> o a gerencia@phonergy.es.`;
   }finally{$("ll-btn").disabled=false}
 }
 
@@ -612,7 +612,7 @@ async function subir(file){
 $("up").addEventListener("change",e=>{subir(e.target.files[0]);e.target.value=""});
 $("f-llamada").addEventListener("submit",pedirLlamada);
 $("llamada").addEventListener("toggle",()=>{if($("llamada").open){cuenta("llamada-abierta");$("ll-nombre").focus()}});
-for(const [id,ev] of [["wa","llamar-factura"],["mail","email-factura"],["wa-movil","llamar-fibra-movil"]])$(id).addEventListener("click",()=>cuenta(ev));
+for(const [id,ev] of [["wa","whatsapp-factura"],["mail","email-factura"],["wa-movil","whatsapp-fibra-movil"]])$(id).addEventListener("click",()=>cuenta(ev));
 const dz=$("drop");
 for(const ev of ["dragenter","dragover"])dz.addEventListener(ev,e=>{e.preventDefault();dz.classList.add("over")});
 for(const ev of ["dragleave","drop"])dz.addEventListener(ev,e=>{e.preventDefault();dz.classList.remove("over")});
